@@ -1,0 +1,16 @@
+# Data Manipulation & Analysis
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning & Forecasting
+scikit-learn
+xgboost
+prophet
+
+# Dashboard Application
+streamlit
